@@ -1,0 +1,201 @@
+esquema,modelo,objetivo,departamento,rsq,rmse,mae,n,nombre_dep
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,01,0.5900742067758292,0.6802113080095433,0.4963513698306829,7551,Amazonas
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,02,0.5496453010824416,0.6722009987344407,0.48751154532263435,10945,Áncash
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,03,0.6453647347872996,0.6940327902124199,0.5302849107442381,5257,Apurímac
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,04,0.4855183515599273,0.6074635817661046,0.46967969679582516,16428,Arequipa
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,05,0.6032162290038066,0.7220407253305985,0.5265217542253419,6333,Ayacucho
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,06,0.6329197073684035,0.624422128064416,0.4645700914723732,7478,Cajamarca
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,07,0.4338410113831786,0.5211020244262694,0.39463442763992834,12616,Callao
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,08,0.6178185334546229,0.5885212400672806,0.45243686857406784,7361,Cusco
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,09,0.6008513876606179,0.7680955070176626,0.5580153094203725,4901,Huancavelica
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,10,0.5906931595355401,0.799244628241239,0.5745264605932441,7531,Huánuco
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,11,0.5126030375785998,0.4734309538944394,0.36385823206971457,16083,Ica
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,12,0.5505234650522598,0.6337657147172325,0.4788442054261723,11378,Junín
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,13,0.5184966200043317,0.5864525945100363,0.43276606468712664,13741,La Libertad
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,14,0.52827253378066,0.5642485118248272,0.41899681173810843,14805,Lambayeque
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,15,0.5051866712797458,0.5583453879865453,0.42336153287821415,52626,Lima
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,16,0.5806613144767144,0.6215442988097536,0.4406930893064684,9996,Loreto
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,17,0.45997671753794095,0.640752433232195,0.48943336966651035,5055,Madre de Dios
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,18,0.569414869456712,0.5925352609272903,0.434439206142225,8310,Moquegua
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,19,0.5846457744760147,0.6823265250510205,0.4855182873895075,6351,Pasco
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,20,0.4956928424229601,0.6127259600104378,0.449763470014242,15786,Piura
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,21,0.5136215374554234,0.7761347859949628,0.5518854641631489,7125,Puno
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,22,0.5686142321569817,0.6208485993561117,0.45805685587170397,10881,San Martín
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,23,0.5427664825539319,0.6020574937439082,0.43974834231433335,12263,Tacna
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,24,0.5305787650310735,0.553365647381781,0.41277967003856275,7318,Tumbes
+Aleatoria (5 particiones),lineal,y1_ln_ingreso_mensual,25,0.5286066845165028,0.5307886244005874,0.4046429378278188,10122,Ucayali
+Aleatoria (5 particiones),lineal,y2_horas_semanales,01,0.20742136003977224,15.083684313834986,11.678496665043703,7551,Amazonas
+Aleatoria (5 particiones),lineal,y2_horas_semanales,02,0.2144015551955806,15.782301997069284,12.03127068119097,10945,Áncash
+Aleatoria (5 particiones),lineal,y2_horas_semanales,03,0.26245668250497367,14.220763690983766,10.81958626297954,5257,Apurímac
+Aleatoria (5 particiones),lineal,y2_horas_semanales,04,0.18166230464846167,16.02555859713703,11.997162876050847,16428,Arequipa
+Aleatoria (5 particiones),lineal,y2_horas_semanales,05,0.18940377775209255,15.109709648407822,11.56666059753104,6333,Ayacucho
+Aleatoria (5 particiones),lineal,y2_horas_semanales,06,0.21617351468720364,14.778824385198648,11.252287258996127,7478,Cajamarca
+Aleatoria (5 particiones),lineal,y2_horas_semanales,07,0.11841908659223299,14.033497913528343,10.413515813212065,12616,Callao
+Aleatoria (5 particiones),lineal,y2_horas_semanales,08,0.2065166266567162,14.136271474485794,10.59292207937138,7361,Cusco
+Aleatoria (5 particiones),lineal,y2_horas_semanales,09,0.24959317162694983,13.204739563858226,10.101367908286798,4901,Huancavelica
+Aleatoria (5 particiones),lineal,y2_horas_semanales,10,0.19153798550227424,16.402469942120455,12.712593354767602,7531,Huánuco
+Aleatoria (5 particiones),lineal,y2_horas_semanales,11,0.22329716828873145,13.397709102166674,9.979098156689533,16083,Ica
+Aleatoria (5 particiones),lineal,y2_horas_semanales,12,0.21293739419846566,16.379512105282945,12.674431032222138,11378,Junín
+Aleatoria (5 particiones),lineal,y2_horas_semanales,13,0.1721532886942282,15.870356685411558,11.798733237018018,13741,La Libertad
+Aleatoria (5 particiones),lineal,y2_horas_semanales,14,0.16837262136480227,14.790775536031973,11.012815812985142,14805,Lambayeque
+Aleatoria (5 particiones),lineal,y2_horas_semanales,15,0.14585743316928462,14.112037077150188,10.513376953580547,52626,Lima
+Aleatoria (5 particiones),lineal,y2_horas_semanales,16,0.16759276092369157,15.829225124354476,11.90680053301843,9996,Loreto
+Aleatoria (5 particiones),lineal,y2_horas_semanales,17,0.13823631174013468,17.453550279958915,13.196218193910392,5055,Madre de Dios
+Aleatoria (5 particiones),lineal,y2_horas_semanales,18,0.1846790049981152,14.96682144169189,11.04860634062336,8310,Moquegua
+Aleatoria (5 particiones),lineal,y2_horas_semanales,19,0.26716641327981483,17.11609185266163,13.24138371471694,6351,Pasco
+Aleatoria (5 particiones),lineal,y2_horas_semanales,20,0.16433305851136365,15.749419936360015,11.898119491253947,15786,Piura
+Aleatoria (5 particiones),lineal,y2_horas_semanales,21,0.1534673042080793,16.669555718168358,12.830410537599814,7125,Puno
+Aleatoria (5 particiones),lineal,y2_horas_semanales,22,0.1689879421273286,14.696718620326997,11.224188732985173,10881,San Martín
+Aleatoria (5 particiones),lineal,y2_horas_semanales,23,0.1414507018080631,15.620160486647048,11.785089347833601,12263,Tacna
+Aleatoria (5 particiones),lineal,y2_horas_semanales,24,0.16761109899348542,15.399585740100266,11.606839242570546,7318,Tumbes
+Aleatoria (5 particiones),lineal,y2_horas_semanales,25,0.14163942574329835,13.582175095281288,10.315087242723957,10122,Ucayali
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,01,0.6277063027043727,0.648804516620008,0.4653234519692178,7551,Amazonas
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,02,0.5890370822153742,0.6423032375162477,0.45534900948989,10945,Áncash
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,03,0.6774184292045888,0.6450152811112337,0.47938692113052933,5257,Apurímac
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,04,0.5138383859579932,0.5829310743280823,0.4423496823719602,16428,Arequipa
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,05,0.6392915147316288,0.6788954153067973,0.4875855439428978,6333,Ayacucho
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,06,0.6575008281023778,0.6012226111092841,0.4365962172532594,7478,Cajamarca
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,07,0.4734704937782472,0.4868769826508927,0.35683036787615935,12616,Callao
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,08,0.6487416625350008,0.5569995669035247,0.41318855656901887,7361,Cusco
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,09,0.6462604688412048,0.7078167549751916,0.5020471705262661,4901,Huancavelica
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,10,0.628621520597722,0.7546551197378457,0.5355726175703726,7531,Huánuco
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,11,0.5353386455676266,0.45573619648874547,0.3420490419067191,16083,Ica
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,12,0.5733141699447671,0.6169096335481459,0.4575383098929469,11378,Junín
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,13,0.5450674742279964,0.5689852537835741,0.4102667698127137,13741,La Libertad
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,14,0.5598063179161202,0.5440626700012241,0.39551023422531634,14805,Lambayeque
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,15,0.5538168371540032,0.5272894559992573,0.3888934479111774,52626,Lima
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,16,0.5998074568865828,0.6101060654931845,0.424798891069655,9996,Loreto
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,17,0.4787956292512989,0.6305580150530183,0.47710741832871983,5055,Madre de Dios
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,18,0.606916100936543,0.5729056460514459,0.4196748407372514,8310,Moquegua
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,19,0.6277140142613309,0.652086892420254,0.4553692930027412,6351,Pasco
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,20,0.5296794569723429,0.5931828856639072,0.4238131345150222,15786,Piura
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,21,0.5558514667006629,0.7395257715897312,0.5223833963251593,7125,Puno
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,22,0.5995760600811588,0.5988028118647447,0.4334867082768225,10881,San Martín
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,23,0.5801196691701672,0.5773199907868185,0.41799165445617215,12263,Tacna
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,24,0.5731090501376582,0.5256025056863883,0.38235238047429954,7318,Tumbes
+Aleatoria (5 particiones),random_forest,y1_ln_ingreso_mensual,25,0.5555919705912308,0.5099799917115606,0.3804052785944178,10122,Ucayali
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,01,0.2662459224727956,14.475887523612332,10.965119388281932,7551,Amazonas
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,02,0.26483595994675974,15.275305638148751,11.43779294967349,10945,Áncash
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,03,0.302932957202226,13.717298215879905,10.176875209852037,5257,Apurímac
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,04,0.22099037789726997,15.638559132783652,11.561998675698723,16428,Arequipa
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,05,0.25425448503188586,14.484361447862074,10.85563871700888,6333,Ayacucho
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,06,0.2702390680925599,14.247254773789306,10.626468461381693,7478,Cajamarca
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,07,0.16694057713552762,13.556979388472792,9.765874037395331,12616,Callao
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,08,0.24897292374603913,13.739411240802163,10.103154898981293,7361,Cusco
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,09,0.3010992249350168,12.735102164763843,9.433757333397352,4901,Huancavelica
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,10,0.24858984414574822,15.779024811291974,12.023259511630188,7531,Huánuco
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,11,0.27283104668748104,12.9316918904183,9.416845582789025,16083,Ica
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,12,0.25115594301122995,15.94967793980005,12.172790128087698,11378,Junín
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,13,0.21422085833349078,15.470288142124797,11.33693661028813,13741,La Libertad
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,14,0.2084616411413106,14.411777394014223,10.56010262994231,14805,Lambayeque
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,15,0.20467102906515092,13.582044157036627,9.917395926046023,52626,Lima
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,16,0.22260512417532255,15.299312802168942,11.239365086859396,9996,Loreto
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,17,0.19084854261026185,16.987047056129835,12.64621541292931,5055,Madre de Dios
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,18,0.24269618290569964,14.410878363733874,10.43096079091006,8310,Moquegua
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,19,0.30870162070610646,16.593660328777716,12.653187665159555,6351,Pasco
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,20,0.21514635296298223,15.27516590112021,11.43425151851799,15786,Piura
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,21,0.21162864101498732,16.098382670694154,12.210709815802016,7125,Puno
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,22,0.2181625933132251,14.247058804190289,10.651339205964458,10881,San Martín
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,23,0.18484502160653415,15.18754176931291,11.326791289546444,12263,Tacna
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,24,0.21567495792455688,14.960112411378663,11.093927833321132,7318,Tumbes
+Aleatoria (5 particiones),random_forest,y2_horas_semanales,25,0.20896517058237546,13.013730011393017,9.643709842961725,10122,Ucayali
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,01,0.5888436807835791,0.6830678796183602,0.49742556338405475,7551,Amazonas
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,02,0.5491839702088527,0.6731626666691679,0.487622807503045,10945,Áncash
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,03,0.6432214143498011,0.6973486448746626,0.5327690579801662,5257,Apurímac
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,04,0.48257343429409916,0.617054387422995,0.47997257564999146,16428,Arequipa
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,05,0.6028215477231974,0.7239237642206084,0.5269340442046128,6333,Ayacucho
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,06,0.6322474986075165,0.6262488472026522,0.46491245471303105,7478,Cajamarca
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,07,0.43272874966876484,0.5277894076370713,0.40101796471378487,12616,Callao
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,08,0.6163680751391536,0.5921091551132167,0.4571024534524757,7361,Cusco
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,09,0.5994256405288687,0.7722488578894167,0.5594018605293727,4901,Huancavelica
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,10,0.5893334578858338,0.803962667697843,0.5759490727021186,7531,Huánuco
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,11,0.5089300583470984,0.48015160101412335,0.3710101479257671,16083,Ica
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,12,0.5498616223472658,0.6346293017721591,0.4803303798578583,11378,Junín
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,13,0.5173466336269213,0.5873512673037249,0.433731529365386,13741,La Libertad
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,14,0.5268417399836163,0.5655357727882128,0.41996387109093003,14805,Lambayeque
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,15,0.49290191396377836,0.5735366395346043,0.4374894962530867,52626,Lima
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,16,0.5800317375544713,0.6226267318803139,0.44060408711495214,9996,Loreto
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,17,0.45897529819254174,0.6485685858953798,0.4983547261479355,5055,Madre de Dios
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,18,0.5666416667188181,0.5948984475832617,0.4368333656888043,8310,Moquegua
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,19,0.5826335205271412,0.6868155786728065,0.48881106428021925,6351,Pasco
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,20,0.4941232255412545,0.6137779610879073,0.4506338262506929,15786,Piura
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,21,0.512602910206798,0.779373759542483,0.5517550020711409,7125,Puno
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,22,0.5682242241642951,0.6211366418656542,0.45827388312277006,10881,San Martín
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,23,0.5408669947105791,0.6034250323757037,0.4406259857990266,12263,Tacna
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,24,0.5299333780532359,0.5540581869375085,0.41325503531581204,7318,Tumbes
+Bloqueada por departamento,lineal,y1_ln_ingreso_mensual,25,0.5278336526451336,0.5336065006361056,0.4083061149237728,10122,Ucayali
+Bloqueada por departamento,lineal,y2_horas_semanales,01,0.20488596818694302,15.115111719820627,11.702256473851294,7551,Amazonas
+Bloqueada por departamento,lineal,y2_horas_semanales,02,0.2137253646434386,15.798319259088945,12.038629048460027,10945,Áncash
+Bloqueada por departamento,lineal,y2_horas_semanales,03,0.2596192668759552,14.271350553121108,10.859152791970363,5257,Apurímac
+Bloqueada por departamento,lineal,y2_horas_semanales,04,0.18088069341843438,16.033888773419132,11.999545826424487,16428,Arequipa
+Bloqueada por departamento,lineal,y2_horas_semanales,05,0.18897977041012404,15.119152125617672,11.568877288581522,6333,Ayacucho
+Bloqueada por departamento,lineal,y2_horas_semanales,06,0.21566477219836974,14.787974416245154,11.256850201959724,7478,Cajamarca
+Bloqueada por departamento,lineal,y2_horas_semanales,07,0.11709879107525675,14.05991846717169,10.451597938527646,12616,Callao
+Bloqueada por departamento,lineal,y2_horas_semanales,08,0.20553137449508183,14.15603741316577,10.617796803471439,7361,Cusco
+Bloqueada por departamento,lineal,y2_horas_semanales,09,0.24875175017101578,13.22577353469404,10.115232674683051,4901,Huancavelica
+Bloqueada por departamento,lineal,y2_horas_semanales,10,0.19060866160339013,16.422823519777722,12.726255572309357,7531,Huánuco
+Bloqueada por departamento,lineal,y2_horas_semanales,11,0.21917472773263819,13.472923170267029,10.075655153821334,16083,Ica
+Bloqueada por departamento,lineal,y2_horas_semanales,12,0.21205692738801893,16.410479703998803,12.69885048271432,11378,Junín
+Bloqueada por departamento,lineal,y2_horas_semanales,13,0.17125202012996651,15.881122245635261,11.814621112393018,13741,La Libertad
+Bloqueada por departamento,lineal,y2_horas_semanales,14,0.16606527119989836,14.83830149227057,11.058001221251146,14805,Lambayeque
+Bloqueada por departamento,lineal,y2_horas_semanales,15,0.14175900730964558,14.177356206134665,10.603583122871429,52626,Lima
+Bloqueada por departamento,lineal,y2_horas_semanales,16,0.16438252569326758,15.865764302737746,11.958915075294577,9996,Loreto
+Bloqueada por departamento,lineal,y2_horas_semanales,17,0.13559157108220532,17.53977850380912,13.252755008361351,5055,Madre de Dios
+Bloqueada por departamento,lineal,y2_horas_semanales,18,0.18169639199929247,15.005764915981938,11.084849117929844,8310,Moquegua
+Bloqueada por departamento,lineal,y2_horas_semanales,19,0.266329058368486,17.16678022171318,13.281000374498724,6351,Pasco
+Bloqueada por departamento,lineal,y2_horas_semanales,20,0.1610382660533143,15.800187852431367,11.923902109311344,15786,Piura
+Bloqueada por departamento,lineal,y2_horas_semanales,21,0.15302605094624017,16.676115918032842,12.833136553508355,7125,Puno
+Bloqueada por departamento,lineal,y2_horas_semanales,22,0.16835865966900446,14.708590929986034,11.231158947572425,10881,San Martín
+Bloqueada por departamento,lineal,y2_horas_semanales,23,0.14028714940380888,15.640458629531503,11.8038568848386,12263,Tacna
+Bloqueada por departamento,lineal,y2_horas_semanales,24,0.1665331469118072,15.409661198944544,11.614268842005277,7318,Tumbes
+Bloqueada por departamento,lineal,y2_horas_semanales,25,0.13938262931682793,13.613696160029292,10.354573338841204,10122,Ucayali
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,01,0.6223577991386865,0.6585195587655277,0.47074218158679787,7551,Amazonas
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,02,0.5881122624745456,0.6449037935849237,0.45722564335962407,10945,Áncash
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,03,0.6697302937238764,0.6552208118264585,0.4885655889562438,5257,Apurímac
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,04,0.5067020806097495,0.5956196582361651,0.45479087526574385,16428,Arequipa
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,05,0.6404182184113767,0.6791649240839212,0.48736998507627494,6333,Ayacucho
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,06,0.6555112811081578,0.607300174183802,0.4414648043473711,7478,Cajamarca
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,07,0.4717638827463604,0.48772689906061356,0.35680818148772864,12616,Callao
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,08,0.6491235270650539,0.5578247762647489,0.4152498006864891,7361,Cusco
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,09,0.6398501156185278,0.7178301310544868,0.5083823754822574,4901,Huancavelica
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,10,0.6260470592964649,0.7638095979689371,0.5411601564207631,7531,Huánuco
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,11,0.5256636417579528,0.46400003420426317,0.3504197452737657,16083,Ica
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,12,0.5709915559584791,0.6191075218091209,0.4593327058745317,11378,Junín
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,13,0.5368849968273526,0.5739680450584678,0.4146257241568028,13741,La Libertad
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,14,0.5578499229314534,0.5458876812648075,0.39594953303346125,14805,Lambayeque
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,15,0.531350091489893,0.5505868936994983,0.41016539054817414,52626,Lima
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,16,0.5965275101123608,0.613567962009062,0.42776695067680076,9996,Loreto
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,17,0.47253607867053266,0.6427046856673339,0.48819292043271056,5055,Madre de Dios
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,18,0.5960917958706543,0.5834552961080536,0.43051797626818195,8310,Moquegua
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,19,0.6233856855269685,0.6603686778555188,0.45938309516598874,6351,Pasco
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,20,0.5280776521783899,0.5948140646633722,0.4247683976435344,15786,Piura
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,21,0.5503104249067303,0.7482644202686625,0.5257687810754708,7125,Puno
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,22,0.5949431643872677,0.6023106094621442,0.43620290741391093,10881,San Martín
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,23,0.5751600513127016,0.5811669842635607,0.4215875283617392,12263,Tacna
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,24,0.5711892262461379,0.5269574148048418,0.38321760459694115,7318,Tumbes
+Bloqueada por departamento,random_forest,y1_ln_ingreso_mensual,25,0.5521509903668194,0.5157363931356777,0.38739602347370855,10122,Ucayali
+Bloqueada por departamento,random_forest,y2_horas_semanales,01,0.25629222207672264,14.59076360570116,11.088965638701366,7551,Amazonas
+Bloqueada por departamento,random_forest,y2_horas_semanales,02,0.2595282185432598,15.341351340566458,11.481161805626797,10945,Áncash
+Bloqueada por departamento,random_forest,y2_horas_semanales,03,0.29060425695440195,13.855575234907915,10.288965657237304,5257,Apurímac
+Bloqueada por departamento,random_forest,y2_horas_semanales,04,0.21133861855043412,15.733505642984916,11.6282653235678,16428,Arequipa
+Bloqueada por departamento,random_forest,y2_horas_semanales,05,0.25535539169617055,14.484920647890299,10.838560493880838,6333,Ayacucho
+Bloqueada por departamento,random_forest,y2_horas_semanales,06,0.26527810435106325,14.305152891894139,10.660141389918282,7478,Cajamarca
+Bloqueada por departamento,random_forest,y2_horas_semanales,07,0.15905896669855213,13.622327348359528,9.825022000161802,12616,Callao
+Bloqueada por departamento,random_forest,y2_horas_semanales,08,0.24176602074552325,13.80640950567965,10.152631371112545,7361,Cusco
+Bloqueada por departamento,random_forest,y2_horas_semanales,09,0.30229789256997613,12.737072997146106,9.504699945599741,4901,Huancavelica
+Bloqueada por departamento,random_forest,y2_horas_semanales,10,0.24335203371237787,15.848094993534016,12.111350713461373,7531,Huánuco
+Bloqueada por departamento,random_forest,y2_horas_semanales,11,0.26857447078263985,12.98026939542137,9.464381057286081,16083,Ica
+Bloqueada por departamento,random_forest,y2_horas_semanales,12,0.2493212330633901,15.954048873412823,12.198469277201824,11378,Junín
+Bloqueada por departamento,random_forest,y2_horas_semanales,13,0.21215204735253043,15.492514556779451,11.351493447470396,13741,La Libertad
+Bloqueada por departamento,random_forest,y2_horas_semanales,14,0.2040233545882178,14.465043231747503,10.644431273449833,14805,Lambayeque
+Bloqueada por departamento,random_forest,y2_horas_semanales,15,0.19423714214293572,13.669199217600001,10.022668695171955,52626,Lima
+Bloqueada por departamento,random_forest,y2_horas_semanales,16,0.21695894495419907,15.359151692425632,11.2752642271072,9996,Loreto
+Bloqueada por departamento,random_forest,y2_horas_semanales,17,0.17916053107146218,17.214297573123343,12.789762412966178,5055,Madre de Dios
+Bloqueada por departamento,random_forest,y2_horas_semanales,18,0.23062649908488267,14.520700344146167,10.542823629564147,8310,Moquegua
+Bloqueada por departamento,random_forest,y2_horas_semanales,19,0.3063600174168392,16.669042703129637,12.69867324733709,6351,Pasco
+Bloqueada por departamento,random_forest,y2_horas_semanales,20,0.20456566713786556,15.403608575431502,11.559947091557838,15786,Piura
+Bloqueada por departamento,random_forest,y2_horas_semanales,21,0.20600612983225614,16.159324704562096,12.273525819935953,7125,Puno
+Bloqueada por departamento,random_forest,y2_horas_semanales,22,0.2174885532636781,14.253964286809317,10.668383952201545,10881,San Martín
+Bloqueada por departamento,random_forest,y2_horas_semanales,23,0.1786437434805516,15.251193043257445,11.388025177210045,12263,Tacna
+Bloqueada por departamento,random_forest,y2_horas_semanales,24,0.2053058534301155,15.056501104088952,11.177826005062613,7318,Tumbes
+Bloqueada por departamento,random_forest,y2_horas_semanales,25,0.2001528581928287,13.102899153980184,9.705732214298195,10122,Ucayali
