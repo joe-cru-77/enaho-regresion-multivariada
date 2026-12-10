@@ -86,4 +86,4 @@ PGDATABASE=enaho
 
 ## Licencia
 
-Código: MIT. Datos procesados: CC BY 4.0 (citar también al INEI como fuente original).
+Código: MIT. Datos procesados: CC BY 4.0. Se derivan de los microdatos de la ENAHO 2014–2025 del Instituto Nacional de Estadística e Informática (INEI); quien los use debe citar también al INEI como fuente original.
